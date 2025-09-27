@@ -1,0 +1,23 @@
+[project]
+name = "automacao-appium"
+version = "0.1.0"
+description = "Realizando automação mobile com o Appium"
+authors = [
+    {name = "Augusto Santos"}
+]
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "robotframework (>=7.3.2,<8.0.0)",
+    "robotframework-appiumlibrary (>=3.1,<4.0)"
+]
+
+[dependency-groups]
+dev = [
+    "robotframework-requests (>=0.9.7,<0.10.0)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"

@@ -1,0 +1,214 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.3.2 (Python 3.11.2 on linux)" generated="2025-09-27T18:49:27.717226" rpa="false" schemaversion="5">
+<suite id="s1" name="Automacao-Mobile-Appium" source="/home/usuario/Documentos/appium/automacao-mobile-appium">
+<suite id="s1-s1" name="Test" source="/home/usuario/Documentos/appium/automacao-mobile-appium/test">
+<suite id="s1-s1-s1" name="Ted" source="/home/usuario/Documentos/appium/automacao-mobile-appium/test/ted.robot">
+<test id="s1-s1-s1-t1" name="Cenário: Acessar app TED" line="9">
+<kw name="Open App" owner="openApp" type="SETUP">
+<kw name="Open Application" owner="AppiumLibrary">
+<arg>remote_url=http://localhost:4723/wd/hub</arg>
+<arg>automationName=UIAutomator2</arg>
+<arg>platformName=${PLATFORM_NAME}</arg>
+<arg>deviceName=Google Pixel 7 Pro</arg>
+<arg>disableIdLocatorAutocompletion=${True}</arg>
+<arg>app=/home/usuario/Documentos/appium/automacao-mobile-appium/resource/utils${/}..${/}app${/}app.apk</arg>
+<doc>Opens a new application to the given Appium server.
+Capabilities of appium server, Android and iOS,
+Please check https://appium.io/docs/en/2.19/guides/caps/
+| *Option*            | *Man.* | *Description*     |
+| remote_url          | Yes    | Appium server url |
+| alias               | No     | alias             |</doc>
+<status status="PASS" start="2025-09-27T18:49:27.930014" elapsed="10.520794"/>
+</kw>
+<status status="PASS" start="2025-09-27T18:49:27.929482" elapsed="10.522059"/>
+</kw>
+<kw name="Click In Next Button" owner="welcomePage">
+<kw name="Wait Until Element Is Visible" owner="AppiumLibrary">
+<msg time="2025-09-27T18:49:41.958412" level="INFO">criteria is Next
+criteria is Next</msg>
+<arg>${welcome.nextButton}</arg>
+<doc>Waits until the element specified by the ``locator`` is visible.</doc>
+<status status="PASS" start="2025-09-27T18:49:38.452889" elapsed="3.505682"/>
+</kw>
+<kw name="Click Element" owner="AppiumLibrary">
+<msg time="2025-09-27T18:49:41.959794" level="INFO">Clicking element 'Next'.</msg>
+<msg time="2025-09-27T18:49:42.158136" level="INFO">criteria is Next</msg>
+<arg>${welcome.nextButton}</arg>
+<doc>Clicks the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-27T18:49:41.958788" elapsed="0.199441"/>
+</kw>
+<status status="PASS" start="2025-09-27T18:49:38.452133" elapsed="3.706188"/>
+</kw>
+<kw name="Select Interest" owner="interestPage">
+<kw name="Wait Until Element Is Visible" owner="AppiumLibrary">
+<msg time="2025-09-27T18:49:44.154364" level="INFO">xpath criteria: //android.widget.TextView[@resource-id="Typography" and @text="Technology"]</msg>
+<arg>${interest.${PLATFORM_NAME}.interestList.format(text='${interestName}')}</arg>
+<doc>Waits until the element specified by the ``locator`` is visible.</doc>
+<status status="PASS" start="2025-09-27T18:49:42.158931" elapsed="1.995605"/>
+</kw>
+<kw name="Click Element" owner="AppiumLibrary">
+<msg time="2025-09-27T18:49:44.157165" level="INFO">Clicking element '//android.widget.TextView[@resource-id="Typography" and @text="Technology"]'.</msg>
+<msg time="2025-09-27T18:49:44.439465" level="INFO">xpath criteria: //android.widget.TextView[@resource-id="Typography" and @text="Technology"]</msg>
+<arg>${interest.${PLATFORM_NAME}.interestList.format(text='${interestName}')}</arg>
+<doc>Clicks the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-27T18:49:44.154850" elapsed="0.284844"/>
+</kw>
+<kw name="Wait Until Element Is Enabled" owner="customKeywords">
+<while condition="${True}">
+<iter>
+<kw name="Run Keyword And Return Status" owner="BuiltIn">
+<kw name="Element Should Be Enabled" owner="AppiumLibrary">
+<msg time="2025-09-27T18:49:45.272653" level="INFO">Element 'Next' is enabled .</msg>
+<msg time="2025-09-27T18:49:45.272760" level="INFO">criteria is Next</msg>
+<arg>${locator}</arg>
+<doc>Verifies that the element identified by ``locator`` is enabled.</doc>
+<status status="PASS" start="2025-09-27T18:49:44.442935" elapsed="0.829867"/>
+</kw>
+<msg time="2025-09-27T18:49:45.272894" level="INFO">${status} = True</msg>
+<var>${status}</var>
+<arg>Element Should Be Enabled</arg>
+<arg>${locator}</arg>
+<doc>Runs the given keyword with given arguments and returns the status as a Boolean value.</doc>
+<status status="PASS" start="2025-09-27T18:49:44.442542" elapsed="0.830367"/>
+</kw>
+<kw name="Exit For Loop If" owner="BuiltIn">
+<msg time="2025-09-27T18:49:45.273185" level="INFO">Exiting for loop altogether.</msg>
+<arg>${status}</arg>
+<doc>Stops executing the enclosing FOR loop if the ``condition`` is true.</doc>
+<status status="PASS" start="2025-09-27T18:49:45.273027" elapsed="0.000233"/>
+</kw>
+<status status="PASS" start="2025-09-27T18:49:44.441966" elapsed="0.831320"/>
+</iter>
+<status status="PASS" start="2025-09-27T18:49:44.441962" elapsed="0.831346"/>
+</while>
+<arg>${interest.nextButton}</arg>
+<timeout value="10 seconds"/>
+<status status="PASS" start="2025-09-27T18:49:44.440334" elapsed="0.833019"/>
+</kw>
+<kw name="Click Element" owner="AppiumLibrary">
+<msg time="2025-09-27T18:49:45.274130" level="INFO">Clicking element 'Next'.</msg>
+<msg time="2025-09-27T18:49:45.534022" level="INFO">criteria is Next</msg>
+<arg>${interest.nextButton}</arg>
+<doc>Clicks the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-27T18:49:45.273416" elapsed="0.260708"/>
+</kw>
+<arg>Technology</arg>
+<status status="PASS" start="2025-09-27T18:49:42.158632" elapsed="3.375583"/>
+</kw>
+<kw name="Select Looking For" owner="lookingForPage">
+<kw name="Wait Until Element Is Visible" owner="AppiumLibrary">
+<msg time="2025-09-27T18:49:47.382260" level="INFO">xpath criteria: //android.widget.TextView[@resource-id="Typography" and @text="Professional growth"]</msg>
+<arg>${lookingFor.${PLATFORM_NAME}.lookingForList.format(theme='${themeName}')}</arg>
+<doc>Waits until the element specified by the ``locator`` is visible.</doc>
+<status status="PASS" start="2025-09-27T18:49:45.535029" elapsed="1.847314"/>
+</kw>
+<kw name="Click Element" owner="AppiumLibrary">
+<msg time="2025-09-27T18:49:47.384422" level="INFO">Clicking element '//android.widget.TextView[@resource-id="Typography" and @text="Professional growth"]'.</msg>
+<msg time="2025-09-27T18:49:48.345963" level="INFO">xpath criteria: //android.widget.TextView[@resource-id="Typography" and @text="Professional growth"]</msg>
+<arg>${lookingFor.${PLATFORM_NAME}.lookingForList.format(theme='${themeName}')}</arg>
+<doc>Clicks the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-27T18:49:47.382498" elapsed="0.963595"/>
+</kw>
+<kw name="Wait Until Element Is Enabled" owner="customKeywords">
+<while condition="${True}">
+<iter>
+<kw name="Run Keyword And Return Status" owner="BuiltIn">
+<kw name="Element Should Be Enabled" owner="AppiumLibrary">
+<msg time="2025-09-27T18:49:48.403720" level="INFO">Element 'Next' is enabled .</msg>
+<msg time="2025-09-27T18:49:48.403829" level="INFO">criteria is Next</msg>
+<arg>${locator}</arg>
+<doc>Verifies that the element identified by ``locator`` is enabled.</doc>
+<status status="PASS" start="2025-09-27T18:49:48.348869" elapsed="0.054997"/>
+</kw>
+<msg time="2025-09-27T18:49:48.403955" level="INFO">${status} = True</msg>
+<var>${status}</var>
+<arg>Element Should Be Enabled</arg>
+<arg>${locator}</arg>
+<doc>Runs the given keyword with given arguments and returns the status as a Boolean value.</doc>
+<status status="PASS" start="2025-09-27T18:49:48.348495" elapsed="0.055478"/>
+</kw>
+<kw name="Exit For Loop If" owner="BuiltIn">
+<msg time="2025-09-27T18:49:48.404271" level="INFO">Exiting for loop altogether.</msg>
+<arg>${status}</arg>
+<doc>Stops executing the enclosing FOR loop if the ``condition`` is true.</doc>
+<status status="PASS" start="2025-09-27T18:49:48.404099" elapsed="0.000255"/>
+</kw>
+<status status="PASS" start="2025-09-27T18:49:48.347887" elapsed="0.056496"/>
+</iter>
+<status status="PASS" start="2025-09-27T18:49:48.347882" elapsed="0.056527"/>
+</while>
+<arg>${lookingFor.nextButton}</arg>
+<timeout value="10 seconds"/>
+<status status="PASS" start="2025-09-27T18:49:48.346518" elapsed="0.057941"/>
+</kw>
+<kw name="Click Element" owner="AppiumLibrary">
+<msg time="2025-09-27T18:49:48.405446" level="INFO">Clicking element 'Next'.</msg>
+<msg time="2025-09-27T18:49:48.659677" level="INFO">criteria is Next</msg>
+<arg>${lookingFor.nextButton}</arg>
+<doc>Clicks the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-27T18:49:48.404558" elapsed="0.255336"/>
+</kw>
+<arg>Professional growth</arg>
+<status status="PASS" start="2025-09-27T18:49:45.534684" elapsed="3.125428"/>
+</kw>
+<kw name="Select Skip Page" owner="skipPage">
+<kw name="Wait Until Element Is Visible" owner="AppiumLibrary">
+<msg time="2025-09-27T18:49:50.631730" level="INFO">criteria is SkipSignInLink</msg>
+<arg>${skipIn.skipButton}</arg>
+<doc>Waits until the element specified by the ``locator`` is visible.</doc>
+<status status="PASS" start="2025-09-27T18:49:48.661578" elapsed="1.970288"/>
+</kw>
+<kw name="Click Element" owner="AppiumLibrary">
+<msg time="2025-09-27T18:49:50.634172" level="INFO">Clicking element 'SkipSignInLink'.</msg>
+<msg time="2025-09-27T18:49:50.877270" level="INFO">criteria is SkipSignInLink</msg>
+<arg>${skipIn.skipButton}</arg>
+<doc>Clicks the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-27T18:49:50.632118" elapsed="0.245268"/>
+</kw>
+<status status="PASS" start="2025-09-27T18:49:48.660742" elapsed="2.217309"/>
+</kw>
+<kw name="Select Home Page" owner="homePage">
+<kw name="Wait Until Element Is Visible" owner="AppiumLibrary">
+<msg time="2025-09-27T18:49:54.810424" level="INFO">criteria is BottomTab_Home
+criteria is BottomTab_Home
+criteria is BottomTab_Home</msg>
+<arg>${home.homeButton}</arg>
+<doc>Waits until the element specified by the ``locator`` is visible.</doc>
+<status status="PASS" start="2025-09-27T18:49:50.879984" elapsed="3.930526"/>
+</kw>
+<kw name="Click Element" owner="AppiumLibrary">
+<msg time="2025-09-27T18:49:54.812244" level="INFO">Clicking element 'BottomTab_Home'.</msg>
+<msg time="2025-09-27T18:49:55.018470" level="INFO">criteria is BottomTab_Home</msg>
+<arg>${home.homeButton}</arg>
+<doc>Clicks the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-27T18:49:54.810653" elapsed="0.207984"/>
+</kw>
+<status status="PASS" start="2025-09-27T18:49:50.878555" elapsed="4.140225"/>
+</kw>
+<kw name="Close All Applications" owner="AppiumLibrary" type="TEARDOWN">
+<doc>Closes all open applications.</doc>
+<status status="PASS" start="2025-09-27T18:49:55.019299" elapsed="0.716539"/>
+</kw>
+<status status="PASS" start="2025-09-27T18:49:27.928825" elapsed="27.809396"/>
+</test>
+<status status="PASS" start="2025-09-27T18:49:27.734793" elapsed="28.005455"/>
+</suite>
+<status status="PASS" start="2025-09-27T18:49:27.734152" elapsed="28.007573"/>
+</suite>
+<status status="PASS" start="2025-09-27T18:49:27.718206" elapsed="28.024013"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Automacao-Mobile-Appium" id="s1" pass="1" fail="0" skip="0">Automacao-Mobile-Appium</stat>
+<stat name="Test" id="s1-s1" pass="1" fail="0" skip="0">Automacao-Mobile-Appium.Test</stat>
+<stat name="Ted" id="s1-s1-s1" pass="1" fail="0" skip="0">Automacao-Mobile-Appium.Test.Ted</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>
